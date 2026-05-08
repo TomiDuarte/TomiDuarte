@@ -103,11 +103,7 @@ Built a full-stack institutional management system for a rugby club, handling pl
 <div align="center">
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=TomiDuarte&theme=tokyonight&hide_border=true&background=0D1117&stroke=A78BFA&ring=A78BFA&fire=FF6B6B&currStreakLabel=A78BFA" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=TomiDuarte&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&langs_count=8" width="41%"/>
 
-<br/><br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=TomiDuarte&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA&text_color=C9D1D9&include_all_commits=true&count_private=true" width="49%"/>
 
 </div>
 
